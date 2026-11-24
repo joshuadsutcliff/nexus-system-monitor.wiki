@@ -1,0 +1,1 @@
+Nexus System Monitor is released under the [MIT License](https://github.com/joshuadsutcliff/nexus-system-monitor/blob/main/LICENSE). [Repository](https://github.com/joshuadsutcliff/nexus-system-monitor) · [Releases](https://github.com/joshuadsutcliff/nexus-system-monitor/releases)
