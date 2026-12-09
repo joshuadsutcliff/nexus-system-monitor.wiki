@@ -1,48 +1,47 @@
 # Getting Started
 
-This page covers the first launch, the permissions some sensors need, and a first task. To download and install Nexus, see [Installation](Installation).
+This guide walks through first launch, OS sensor permissions, and creating your first custom page. For platform downloads, see [Installation](Installation).
 
-## First launch
+## First Launch
 
-Nexus opens on the **Dashboard**. The sidebar lists the views in four sections: Overview, Apps & Processes, Storage & Network, and Hardware & Pro Tools. See [Dashboard and Views](Dashboard-and-Views).
+Nexus opens directly on the **Dashboard**. The sidebar groups all 18 views into four sections: **Overview**, **Apps & Processes**, **Storage & Network**, and **Hardware & Pro Tools** (see [Dashboard and Views](Dashboard-and-Views)).
 
-If you used an earlier version, the first start of 0.10.0 moves your old dashboard layout to a page. A tile whose sensor is gone shows **Missing sensor**. It does not fall back to CPU.
+When upgrading from an earlier release, v0.10.0 migrates your previous dashboard layout into a custom page automatically. If a migrated tile references a sensor unavailable on your hardware, Nexus labels it **Missing sensor** rather than substituting CPU metrics.
 
-Nexus keeps its settings in `preferences.json` and its pages in a `pages` folder next to that file. The default folder is:
+Settings live in `preferences.json` alongside a `pages/` directory:
 
-| Platform | Folder |
+| Platform | Configuration Folder |
 | :--- | :--- |
-| macOS | `~/Library/Application Support/NexusSystemMonitor` |
-| Linux | `$XDG_DATA_HOME/NexusSystemMonitor` or `~/.local/share/NexusSystemMonitor` |
-| Windows | `%APPDATA%\NexusSystemMonitor` or `%LOCALAPPDATA%\NexusSystemMonitor` |
+| **macOS** | `~/Library/Application Support/NexusSystemMonitor` |
+| **Linux** | `$XDG_DATA_HOME/NexusSystemMonitor` or `~/.local/share/NexusSystemMonitor` |
+| **Windows** | `%APPDATA%\NexusSystemMonitor` or `%LOCALAPPDATA%\NexusSystemMonitor` |
 
-## Permissions
+## OS Permissions
 
-Some sensors need a permission. When one is missing, Nexus shows a card that names the permission and links to the right settings page. Without the permission, Nexus marks the sensor as unavailable and shows no value.
+Protected sensors require explicit OS permissions. When a permission is missing, Nexus marks the sensor unavailable, displays no fabricated value, and provides a direct link to the corresponding system settings pane.
 
-On macOS the two main examples are:
+On macOS, the two most common permissions are:
+- **Full Disk Access:** Required by Disk Space to inspect protected directories such as `~/Library/Containers`.
+- **Location Services:** Required by macOS to expose the active Wi-Fi SSID.
 
-- **Full Disk Access.** Disk Space needs it to measure protected folders such as `~/Library/Containers`.
-- **Location Services.** macOS hides Wi-Fi network names until you grant it.
-
-The **Honesty & Provenance** view collects these cards in one list. Each card has a button that opens the right System Settings page.
+Open **Honesty & Provenance** in the sidebar to see every permission card and direct System Settings shortcut in one place.
 
 ![The Honesty and Provenance view on macOS. The Permissions and Feature Unlock Guide lists Full Disk Access, App Management, Location Services, Login Items and Extensions, and Root Daemons and Kernel Sockets, each with a button](images/honesty-macos.png)
 
-## A first task: add a Thermals page
+## Quick Walkthrough: Add a Thermals Page
 
-1. Open the page menu (the **...** button at the top right of a page, or right-click a page in the sidebar).
-2. Click **Add Page...**.
-3. Pick the **Thermals** template.
-4. The new page appears in the **Pages** section of the sidebar.
+1. Open the page menu (**...** at the top right, or right-click any page in the sidebar).
+2. Select **Add Page...**.
+3. Choose the **Thermals** template.
+4. Your new page appears under **Pages** in the sidebar.
 
 ![A Thermals page made from the Thermals template. The Pages sidebar section lists Dashboard and Thermals](images/pages-macos.png)
 
-To change the page, click **Edit**. See [Pages and Edit Mode](Pages-and-Edit-Mode).
+Click **Edit** on any page to customize rows, tiles, and widget faces (see [Pages and Edit Mode](Pages-and-Edit-Mode)).
 
-## Next steps
+## Next Steps
 
-- [Themes](Themes): pick one of the 23 presets.
-- [Processes](Processes): sort and act on running processes.
-- [CLI and TUI](CLI-and-TUI): use the `nexus` command in a terminal.
-- [Keyboard Shortcuts](Keyboard-Shortcuts): press Cmd+K (Ctrl+K on Windows and Linux) for the command palette.
+- [Themes](Themes): Browse all 23 built-in presets or create your own.
+- [Processes](Processes): Sort, filter, inspect, and safely control running processes.
+- [CLI and TUI](CLI-and-TUI): Run `nexus` from your terminal or export Prometheus metrics.
+- [Keyboard Shortcuts](Keyboard-Shortcuts): Press `Cmd+K` (`Ctrl+K` on Windows and Linux) to open the command palette.

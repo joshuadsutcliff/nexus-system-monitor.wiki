@@ -1,11 +1,11 @@
 **[Home](Home)**
 
-**Get started**
+**Get Started**
 - [Installation](Installation)
 - [Getting Started](Getting-Started)
 - [Build from Source](Build-from-Source)
 
-**Use the app**
+**Using Nexus**
 - [Dashboard and Views](Dashboard-and-Views)
 - [Pages and Edit Mode](Pages-and-Edit-Mode)
 - [Live Graphs and Meters](Live-Graphs-and-Meters)
@@ -15,13 +15,14 @@
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 
-**Terminal**
+**Terminal & Updates**
 - [CLI and TUI](CLI-and-TUI)
-
-**Updates**
 - [Updates and Signatures](Updates-and-Signatures)
 
-**Help**
+**Reference**
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Known Limits](Known-Limits)
 - [Changelog](Changelog)
+
+---
+[Source](https://github.com/joshuadsutcliff/nexus-system-monitor) · [Releases](https://github.com/joshuadsutcliff/nexus-system-monitor/releases) · [Issues](https://github.com/joshuadsutcliff/nexus-system-monitor/issues)
